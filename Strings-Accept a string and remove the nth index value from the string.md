@@ -16,21 +16,27 @@ To write a Python program that accepts a string and removes the character at a s
 
 ## 💻 Program
 ```
-text = "google"
-reversed_text = text[::-1]
+def remove(string):
+    n = int(input("Enter the index to remove: "))
+    a = ""
+    for i in range(len(string)):
+        if i != n:
+            a += string[i]
+    return a
 
-if text == reversed_text:
-    print(f'"{text}" is a palindrome')
-else:
-    print(f'"{text}" is not a palindrome')
+
+text = input("Enter a string: ")
+result = remove(text)
+print("Modified string:", result)
 ```
 ## Output
 ```
-"google" is not a palindrome
+Enter a string: Python
+Enter the index to remove: 2
+Modified string: Pyhon
 ```
-
-<img width="1002" height="388" alt="image" src="https://github.com/user-attachments/assets/9c8a9260-92a8-47dd-b57e-530a117a4161" />
+<img width="1085" height="581" alt="image" src="https://github.com/user-attachments/assets/f5951e9d-443e-4efe-8bba-6db7f146fcb2" />
 
 
 ## Result
-Thus, the Python program to check whether the string "google" is a palindrome using slicing was executed successfully and the output was verified.
+Thus, the Python program to accept a string and remove the character at the nth index was executed successfully and the output was verified.
